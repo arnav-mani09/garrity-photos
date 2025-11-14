@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Garrity Photos</title>
+    <style>
+        :root {
+            color-scheme: light;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #fff;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: flex-start;
+            padding: 3rem 0 4rem;
+        }
+        main {
+            width: min(1400px, 100%);
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+        }
+        .gallery {
+            display: flex;
+            gap: 2rem;
+            overflow-x: auto;
+            padding: 2rem 10vw 3rem;
+            scroll-snap-type: x mandatory;
+        }
+        .gallery img {
+            max-height: 55vh;
+            border-radius: 0.5rem;
+            scroll-snap-align: center;
+            object-fit: contain;
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 400ms ease, transform 400ms ease;
+        }
+        .gallery img.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .gallery::-webkit-scrollbar {
+            height: 0.5rem;
+        }
+        .gallery::-webkit-scrollbar-thumb {
+            background: #bbb;
+            border-radius: 999px;
+        }
+        .text-box {
+            height: 300px;
+            width: min(50%, 700px);
+            margin: 0 auto;
+            border: 1px solid #ddd;
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            color: #666;
+            text-align: center;
+            padding: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Garrity Photos</h1>
+        <div class="gallery">
+        <img src="images/Screenshot 2025-11-13 at 10.35.00 PM.png" alt="Screenshot 2025-11-13 at 10.35.00 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.05 PM.png" alt="Screenshot 2025-11-13 at 10.35.05 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.10 PM.png" alt="Screenshot 2025-11-13 at 10.35.10 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.14 PM.png" alt="Screenshot 2025-11-13 at 10.35.14 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.18 PM.png" alt="Screenshot 2025-11-13 at 10.35.18 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.23 PM.png" alt="Screenshot 2025-11-13 at 10.35.23 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.30 PM.png" alt="Screenshot 2025-11-13 at 10.35.30 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.35 PM.png" alt="Screenshot 2025-11-13 at 10.35.35 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.40 PM.png" alt="Screenshot 2025-11-13 at 10.35.40 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.45 PM.png" alt="Screenshot 2025-11-13 at 10.35.45 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.51 PM.png" alt="Screenshot 2025-11-13 at 10.35.51 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.35.56 PM.png" alt="Screenshot 2025-11-13 at 10.35.56 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.00 PM.png" alt="Screenshot 2025-11-13 at 10.36.00 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.05 PM.png" alt="Screenshot 2025-11-13 at 10.36.05 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.09 PM.png" alt="Screenshot 2025-11-13 at 10.36.09 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.14 PM.png" alt="Screenshot 2025-11-13 at 10.36.14 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.19 PM.png" alt="Screenshot 2025-11-13 at 10.36.19 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.25 PM.png" alt="Screenshot 2025-11-13 at 10.36.25 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.30 PM.png" alt="Screenshot 2025-11-13 at 10.36.30 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.34 PM.png" alt="Screenshot 2025-11-13 at 10.36.34 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.39 PM.png" alt="Screenshot 2025-11-13 at 10.36.39 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.44 PM.png" alt="Screenshot 2025-11-13 at 10.36.44 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.50 PM.png" alt="Screenshot 2025-11-13 at 10.36.50 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.36.56 PM.png" alt="Screenshot 2025-11-13 at 10.36.56 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.04 PM.png" alt="Screenshot 2025-11-13 at 10.37.04 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.11 PM.png" alt="Screenshot 2025-11-13 at 10.37.11 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.15 PM.png" alt="Screenshot 2025-11-13 at 10.37.15 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.21 PM.png" alt="Screenshot 2025-11-13 at 10.37.21 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.25 PM.png" alt="Screenshot 2025-11-13 at 10.37.25 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.32 PM.png" alt="Screenshot 2025-11-13 at 10.37.32 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.37 PM.png" alt="Screenshot 2025-11-13 at 10.37.37 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.42 PM.png" alt="Screenshot 2025-11-13 at 10.37.42 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.48 PM.png" alt="Screenshot 2025-11-13 at 10.37.48 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.37.56 PM.png" alt="Screenshot 2025-11-13 at 10.37.56 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.00 PM.png" alt="Screenshot 2025-11-13 at 10.38.00 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.06 PM.png" alt="Screenshot 2025-11-13 at 10.38.06 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.12 PM.png" alt="Screenshot 2025-11-13 at 10.38.12 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.17 PM.png" alt="Screenshot 2025-11-13 at 10.38.17 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.23 PM.png" alt="Screenshot 2025-11-13 at 10.38.23 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.27 PM.png" alt="Screenshot 2025-11-13 at 10.38.27 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.34 PM.png" alt="Screenshot 2025-11-13 at 10.38.34 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.38 PM.png" alt="Screenshot 2025-11-13 at 10.38.38 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.42 PM.png" alt="Screenshot 2025-11-13 at 10.38.42 PM" loading="lazy" />
+        <img src="images/Screenshot 2025-11-13 at 10.38.49 PM.png" alt="Screenshot 2025-11-13 at 10.38.49 PM" loading="lazy" />
+        </div>
+        <section class="text-box">enter text here</section>
+    </main>
+    <script>
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { root: document.querySelector('.gallery'), threshold: 0.5 }
+        );
+
+        document.querySelectorAll('.gallery img').forEach((img) => observer.observe(img));
+    </script>
+</body>
+</html>
